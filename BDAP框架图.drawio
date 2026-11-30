@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="第 1 页" id="1MHKw-pSE4Uq7NHlE01C">
-    <mxGraphModel dx="2278" dy="755" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2320" dy="777" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -69,6 +69,30 @@
         </mxCell>
         <mxCell id="MbBNPg1_DeId3dHhzcvS-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="联网搜索" vertex="1">
           <mxGeometry height="30" width="60" x="865" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="MbBNPg1_DeId3dHhzcvS-24" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/icon-cache1/Education_and_School_Glyph_24_px-2540/Instructor_professor_teacher_teaching_tutor_-772.svg;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="510" y="115" as="geometry" />
+        </mxCell>
+        <mxCell id="MbBNPg1_DeId3dHhzcvS-25" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/icon-cache1/EdUcAtIoN-2132/2-727.svg;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="40" width="41.08" x="600" y="114.99999999999999" as="geometry" />
+        </mxCell>
+        <mxCell id="MbBNPg1_DeId3dHhzcvS-26" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/material-symbols/1/Monitoring.svg;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="41.08" width="41.08" x="930" y="119.45999999999998" as="geometry" />
+        </mxCell>
+        <mxCell id="MbBNPg1_DeId3dHhzcvS-27" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/icon-cache1/Online_Marketing_Hand_Drawn_vol_1-2932/board__frame__landscape__education__presentation__teach__screen-1493.svg;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="41.08" width="41.08" x="810" y="113.92" as="geometry" />
+        </mxCell>
+        <mxCell id="MbBNPg1_DeId3dHhzcvS-28" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="教师管理" vertex="1">
+          <mxGeometry height="30" width="60" x="496" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="MbBNPg1_DeId3dHhzcvS-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="作业统计" vertex="1">
+          <mxGeometry height="30" width="60" x="590.54" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="MbBNPg1_DeId3dHhzcvS-30" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="教学案例" vertex="1">
+          <mxGeometry height="30" width="60" x="801" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="MbBNPg1_DeId3dHhzcvS-31" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="智能拓展实验" vertex="1">
+          <mxGeometry height="30" width="107.92" x="902.08" y="155" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
