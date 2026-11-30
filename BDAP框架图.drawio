@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="第 1 页" id="1MHKw-pSE4Uq7NHlE01C">
-    <mxGraphModel dx="2068" dy="646" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2278" dy="755" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -39,6 +39,24 @@
         </mxCell>
         <mxCell id="MbBNPg1_DeId3dHhzcvS-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;外&lt;/div&gt;&lt;div&gt;部&lt;/div&gt;&lt;div&gt;数&lt;/div&gt;&lt;div&gt;据&lt;/div&gt;" vertex="1">
           <mxGeometry height="30" width="60" x="800" y="876" as="geometry" />
+        </mxCell>
+        <mxCell id="MbBNPg1_DeId3dHhzcvS-11" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/icon-cache1/Iconoir_Vol_1-2338/book-878.svg;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="731" y="869" as="geometry" />
+        </mxCell>
+        <mxCell id="MbBNPg1_DeId3dHhzcvS-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="BDAP知识库" vertex="1">
+          <mxGeometry height="30" width="100" x="696" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="MbBNPg1_DeId3dHhzcvS-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="工作流日志" vertex="1">
+          <mxGeometry height="30" width="80" x="501" y="891" as="geometry" />
+        </mxCell>
+        <mxCell id="MbBNPg1_DeId3dHhzcvS-15" parent="1" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;align=center;strokeColor=none;fillColor=#00BEF2;shape=mxgraph.azure.cloud_services_configuration_file;pointerEvents=1;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="21" width="21" x="530.5" y="873.5" as="geometry" />
+        </mxCell>
+        <mxCell id="MbBNPg1_DeId3dHhzcvS-16" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/material-symbols/1/Chat.svg;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="625" y="869" as="geometry" />
+        </mxCell>
+        <mxCell id="MbBNPg1_DeId3dHhzcvS-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="对话记录" vertex="1">
+          <mxGeometry height="30" width="60" x="610" y="890" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
