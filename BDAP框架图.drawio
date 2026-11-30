@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="第 1 页" id="1MHKw-pSE4Uq7NHlE01C">
-    <mxGraphModel dx="3402" dy="1340" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2973" dy="1117" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -17,7 +17,7 @@
           <mxGeometry height="30" width="60" x="421" y="125" as="geometry" />
         </mxCell>
         <mxCell id="MbBNPg1_DeId3dHhzcvS-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;arcSize=6;" value="" vertex="1">
-          <mxGeometry height="100" width="600" x="480" y="240" as="geometry" />
+          <mxGeometry height="110" width="600" x="480" y="240" as="geometry" />
         </mxCell>
         <mxCell id="MbBNPg1_DeId3dHhzcvS-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;div&gt;界&lt;/div&gt;&lt;div&gt;面&lt;/div&gt;&lt;div&gt;反&lt;/div&gt;&lt;div&gt;馈&lt;/div&gt;" vertex="1">
           <mxGeometry height="30" width="60" x="421" y="275" as="geometry" />
@@ -135,6 +135,27 @@
         </mxCell>
         <mxCell id="MbBNPg1_DeId3dHhzcvS-47" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="元数据管理" vertex="1">
           <mxGeometry height="30" width="67" x="958" y="738" as="geometry" />
+        </mxCell>
+        <mxCell id="MbBNPg1_DeId3dHhzcvS-48" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/flat-color-icons/1/Line_Chart.svg;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="45" width="48" x="510" y="264" as="geometry" />
+        </mxCell>
+        <mxCell id="MbBNPg1_DeId3dHhzcvS-49" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/flat-color-icons/1/Scatter_Plot.svg;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="77" width="80" x="590" y="249" as="geometry" />
+        </mxCell>
+        <mxCell id="MbBNPg1_DeId3dHhzcvS-50" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/flat-color-icons/1/Pie_Chart.svg;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="64" width="67" x="694" y="258" as="geometry" />
+        </mxCell>
+        <mxCell id="MbBNPg1_DeId3dHhzcvS-51" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="可视化实验结果" vertex="1">
+          <mxGeometry height="30" width="257" x="504" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="MbBNPg1_DeId3dHhzcvS-52" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/icon-cache1/Survey___Rating-2409/Survey_rating_rate-22-613.svg;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="72" width="72" x="1178" y="355.97" as="geometry" />
+        </mxCell>
+        <mxCell id="MbBNPg1_DeId3dHhzcvS-53" parent="1" style="shape=image;html=1;verticalAlign=top;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;imageAspect=0;aspect=fixed;image=https://icons.diagrams.net/assets/users-and-roles/1/Reviewer.svg;labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="64" width="96" x="951" y="252" as="geometry" />
+        </mxCell>
+        <mxCell id="MbBNPg1_DeId3dHhzcvS-54" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="教学评估" vertex="1">
+          <mxGeometry height="30" width="60" x="966" y="316" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
