@@ -58,6 +58,18 @@
         <mxCell id="MbBNPg1_DeId3dHhzcvS-17" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="对话记录" vertex="1">
           <mxGeometry height="30" width="60" x="610" y="890" as="geometry" />
         </mxCell>
+        <mxCell id="MbBNPg1_DeId3dHhzcvS-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="外部知识库" vertex="1">
+          <mxGeometry height="30" width="67" x="1009" y="890" as="geometry" />
+        </mxCell>
+        <mxCell id="MbBNPg1_DeId3dHhzcvS-20" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/networking/Azure_Access_Point.svg;points=[[0.5,0.048,0],[0.521,1,0],[0.098,0.5,0],[1,0.503,0],[0.792,0.194,0],[0.852,0.819,0],[0.155,0.811,0],[0.073,0.176,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="29.42" width="30" x="1027.5" y="869" as="geometry" />
+        </mxCell>
+        <mxCell id="MbBNPg1_DeId3dHhzcvS-21" parent="1" style="image;aspect=fixed;html=1;align=center;fontSize=12;image=img/lib/azure2/networking/Network_Watcher.svg;points=[[0.5,0.025,0],[0.5,0.796,0],[0.136,0.5,0],[0.97,0.5,0],[0.89,0.1,0],[0.897,0.615,0],[0.01,0.985,0],[0.395,0.088,0]];labelPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="880" y="869" as="geometry" />
+        </mxCell>
+        <mxCell id="MbBNPg1_DeId3dHhzcvS-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="联网搜索" vertex="1">
+          <mxGeometry height="30" width="60" x="865" y="890" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
