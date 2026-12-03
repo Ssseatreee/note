@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="第 1 页" id="1MHKw-pSE4Uq7NHlE01C">
-    <mxGraphModel dx="3402" dy="1340" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2603" dy="924" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -366,6 +366,12 @@
             <mxPoint x="899.05" y="245" as="sourcePoint" />
             <mxPoint x="899.05" y="185" as="targetPoint" />
           </mxGeometry>
+        </mxCell>
+        <mxCell id="RJA10d97dWofy4fk7Skg-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="大模型应用框架" vertex="1">
+          <mxGeometry height="30" width="91" x="622" y="605" as="geometry" />
+        </mxCell>
+        <mxCell id="RJA10d97dWofy4fk7Skg-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="集成应用环境" vertex="1">
+          <mxGeometry height="30" width="80" x="768" y="607" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
